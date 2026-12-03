@@ -1,0 +1,88 @@
+{
+  "type": "object",
+  "name": "Employee",
+  "properties": {
+    "full_name": {
+      "type": "string",
+      "description": "\u0646\u0627\u0645 \u0648 \u0646\u0627\u0645 \u062e\u0627\u0646\u0648\u0627\u062f\u06af\u06cc \u06a9\u0627\u0631\u0634\u0646\u0627\u0633"
+    },
+    "team": {
+      "type": "string",
+      "enum": [
+        "\u0634\u0628\u06a9\u0647",
+        "\u062f\u0648\u0627\u067e\u0633",
+        "\u0627\u0645\u0646\u06cc\u062a",
+        "\u0633\u06cc\u0633\u062a\u0645\u200c\u0647\u0627",
+        "\u067e\u0634\u062a\u06cc\u0628\u0627\u0646\u06cc"
+      ],
+      "enumColors": [
+        "blue",
+        "purple",
+        "red",
+        "green",
+        "gray"
+      ],
+      "description": "\u062a\u06cc\u0645 \u0639\u0645\u0644\u06cc\u0627\u062a\u06cc"
+    },
+    "layer": {
+      "type": "string",
+      "enum": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "enumColors": [
+        "gray",
+        "yellow",
+        "green"
+      ],
+      "description": "\u0644\u0627\u06cc\u0647 \u067e\u0634\u062a\u06cc\u0628\u0627\u0646\u06cc"
+    },
+    "role_title": {
+      "type": "string",
+      "description": "\u0639\u0646\u0648\u0627\u0646 \u0634\u063a\u0644\u06cc"
+    },
+    "phone": {
+      "type": "string",
+      "description": "\u0634\u0645\u0627\u0631\u0647 \u062a\u0645\u0627\u0633 \u0647\u0645\u0631\u0627\u0647"
+    },
+    "internal_ext": {
+      "type": "string",
+      "description": "\u0634\u0645\u0627\u0631\u0647 \u062f\u0627\u062e\u0644\u06cc"
+    },
+    "email": {
+      "type": "string",
+      "description": "\u0627\u06cc\u0645\u06cc\u0644 \u0633\u0627\u0632\u0645\u0627\u0646\u06cc"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "\u0641\u0639\u0627\u0644 \u062f\u0631 \u0686\u0631\u062e\u0647 \u0634\u06cc\u0641\u062a"
+    }
+  },
+  "required": [
+    "full_name"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

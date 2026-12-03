@@ -1,0 +1,63 @@
+{
+  "type": "object",
+  "name": "OnCall",
+  "properties": {
+    "from_date": {
+      "type": "string",
+      "description": "\u0634\u0631\u0648\u0639 \u0622\u0646\u06a9\u0627\u0644 (\u0634\u0645\u0633\u06cc)"
+    },
+    "to_date": {
+      "type": "string",
+      "description": "\u067e\u0627\u06cc\u0627\u0646 \u0622\u0646\u06a9\u0627\u0644 (\u0634\u0645\u0633\u06cc)"
+    },
+    "layer": {
+      "type": "string",
+      "enum": [
+        "L2",
+        "L3"
+      ],
+      "enumColors": [
+        "yellow",
+        "green"
+      ],
+      "description": "\u0644\u0627\u06cc\u0647 \u0622\u0646\u06a9\u0627\u0644"
+    },
+    "team": {
+      "type": "string",
+      "description": "\u062a\u06cc\u0645"
+    },
+    "person": {
+      "type": "string",
+      "description": "\u0641\u0631\u062f \u0622\u0646\u06a9\u0627\u0644"
+    },
+    "phone": {
+      "type": "string",
+      "description": "\u0634\u0645\u0627\u0631\u0647 \u062a\u0645\u0627\u0633"
+    }
+  },
+  "required": [
+    "person"
+  ],
+  "rls": {
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
